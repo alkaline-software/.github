@@ -42,9 +42,9 @@ Markdown notes on your Mac, kept as plain files in a folder of your own.
 
 <br clear="left">
 
-### <a href="https://github.com/alkaline-software/MiniCalendar"><img src="assets/minicalendar.png" alt="MiniCalendar icon" width="80" align="left"></a> [MiniCalendar](https://github.com/alkaline-software/MiniCalendar)
+### <a href="https://github.com/alkaline-software/toki"><img src="assets/toki.png" alt="Toki icon" width="80" align="left"></a> [Toki](https://github.com/alkaline-software/toki)
 
-A macOS menu bar calendar with Chinese lunar calendar support.
+A calendar in your Mac's menu bar, with your events, your reminders, and Chinese lunar dates.
 
 <br clear="left">
 
