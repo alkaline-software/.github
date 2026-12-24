@@ -54,4 +54,4 @@ A calendar in your Mac's menu bar, with your events, your reminders, and Chinese
 
 <br clear="left">
 
-Our app development standards live in the [constitution](https://github.com/alkaline-software/constitution).
+Every app here is designed and built to one set of [standards](https://github.com/alkaline-software/standards).
