@@ -18,6 +18,12 @@ The agentic development environment. The agent chat takes the middle of the wind
 
 <br clear="left">
 
+### <a href="https://github.com/alkaline-software/sekai"><img src="assets/sekai.png" alt="Sekai icon" width="80" align="left"></a> [Sekai](https://github.com/alkaline-software/sekai)
+
+Every text file on your Mac in one window: markdown, Word, Excel, PowerPoint, LaTeX, Typst, code and tables to write in, and PDFs to read.
+
+<br clear="left">
+
 ### <a href="https://github.com/alkaline-software/kotoba"><img src="assets/kotoba.png" alt="Kotoba icon" width="80" align="left"></a> [Kotoba](https://github.com/alkaline-software/kotoba)
 
 Dictation anywhere on your Mac, run on your machine so nothing you say leaves it.
