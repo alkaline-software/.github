@@ -14,43 +14,43 @@ Alkaline Software is a two-person development team. The name comes from chemistr
 
 ### <a href="https://emaki.lol"><img src="assets/emaki.png" alt="Emaki icon" width="80" align="left"></a> [Emaki](https://emaki.lol)
 
-The agentic development environment. The agent chat takes the middle of the window, with sessions grouped under their projects. Works with Claude Code and Codex on macOS, Windows and Linux.
+The agentic development environment. The agent chat takes the middle of the window, your sessions sit under their projects, and files, terminals and an outline come at a key. Works with Claude Code, Codex, the Antigravity CLI and Pi on macOS, Windows and Linux.
 
 <br clear="left">
 
 ### <a href="https://github.com/alkaline-software/sekai"><img src="assets/sekai.png" alt="Sekai icon" width="80" align="left"></a> [Sekai](https://github.com/alkaline-software/sekai)
 
-Every text file on your Mac in one window: markdown, Word, Excel, PowerPoint, LaTeX, Typst, code and tables to write in, and PDFs to read.
+Every text file on your Mac in one window: Word, Excel, PowerPoint, markdown, LaTeX, Typst, code, tables and PDFs, each with the tools of its kind. Microsoft Office need not be installed.
 
 <br clear="left">
 
 ### <a href="https://github.com/alkaline-software/kotoba"><img src="assets/kotoba.png" alt="Kotoba icon" width="80" align="left"></a> [Kotoba](https://github.com/alkaline-software/kotoba)
 
-Dictation anywhere on your Mac, run on your machine so nothing you say leaves it.
+Dictation anywhere on your Mac, in any language or two in a sentence, by speech models that run on your machine. It takes commands by voice too.
 
 <br clear="left">
 
 ### <a href="https://github.com/alkaline-software/tabflip"><img src="assets/tabflip.png" alt="Tabflip icon" width="80" align="left"></a> [Tabflip](https://github.com/alkaline-software/tabflip)
 
-A Mac window switcher: ⌘Tab between windows, not apps.
+A Mac window switcher: hold ⌘, press Tab, and go to any window from a list of them all.
 
 <br clear="left">
 
 ### <a href="https://github.com/alkaline-software/mado"><img src="assets/mado.png" alt="Mado icon" width="80" align="left"></a> [Mado](https://github.com/alkaline-software/mado)
 
-A Mac window manager: halves, corners and the next display from the keyboard, or by dragging a window to an edge of the screen.
+A Mac window manager: halves, corners, tilings and the next display from the keyboard, or by dragging a window to an edge of the screen.
 
 <br clear="left">
 
 ### <a href="https://github.com/alkaline-software/onyx"><img src="assets/onyx.png" alt="Onyx icon" width="80" align="left"></a> [Onyx](https://github.com/alkaline-software/onyx)
 
-Markdown notes on your Mac, kept as plain files in a folder of your own.
+Markdown notes on your Mac, iPhone and iPad, drawn as they read while you write, and kept as plain files in a folder of your own.
 
 <br clear="left">
 
 ### <a href="https://github.com/alkaline-software/toki"><img src="assets/toki.png" alt="Toki icon" width="80" align="left"></a> [Toki](https://github.com/alkaline-software/toki)
 
-A calendar in your Mac's menu bar, with your events, your reminders, and Chinese lunar dates.
+A calendar for your Mac, in a window of its own and in the menu bar, with your events, your reminders, the weather and Chinese lunar dates.
 
 <br clear="left">
 
